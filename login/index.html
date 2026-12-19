@@ -1,13 +1,33 @@
-<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="refresh" content="0;url=https://connect.quintondev.com/">
-<title>Log in | Quinton Dev</title>
-</head>
-<body>
-<p>Redirecting to Quinton Dev Connect…</p>
-<script>window.location.replace("https://connect.quintondev.com/");</script>
-</body>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login | Quinton Dev</title>
+        <link rel="icon" href="./Favicon.svg">
+        <link rel="stylesheet" href="./style.css">
+    </head>
+
+    <body>
+        <div id="loginWrap">
+            <img src="./Logo.svg" alt="Quinton Dev Logo" id="logo">
+            <div id="title" class="bold">Log in to Quinton Dev</div>
+            <div id="inputWrap">
+                <div class="input">
+                    <input placeholder="Email" id="emailInput" type="email">
+                </div>
+                <div id="inputPassReset">
+                    <div class="input">
+                        <input placeholder="Password" id="passwordInput" type="password">
+                    </div>
+                    <div id="passwordReset">Forgot password?</div>
+                </div>
+            </div>
+            <div id="logInBtn">Log in</div>
+            <div id="signUpBtn">Create an account</div>
+            <div id="legalWrap"><div id="legal">By continuing you agree to Quinton Dev's<br><span class="legalHighLite">terms of service</span> & <span class="legalHighLite">privacy policy</span>.</div></div>
+            <div id="copyright">Copyright © Quinton Dev 2026</div>
+        </div>
+    </body>
+
 </html>
